@@ -2,13 +2,13 @@
 from random import choice
 from unittest import case
 
+
 #MoMo User
 def momouser():
             number1 = input("Enter Number To Transfer Money: ")
             number2 = input("Confirm Number To Transfer Money: ")
             while number1 != number2:
                 print("Number does not match. Please try again!")
-                number1 = input("Enter Number To Transfer Money: ")
                 number2 = input("Confirm Number To Transfer Money: ")
             else: amount = input("Enter Amount To Transfer: ")
             ref = input("Input Reference: ")
@@ -28,7 +28,6 @@ def nonmomouser():
             number2 = input("Confirm Number To Transfer Money: ")
             while number1 != number2:
                 print("Number does not match. Please try again!")
-                number1 = input("Enter Number To Transfer Money: ")
                 number2 = input("Confirm Number To Transfer Money: ")
             else:
                 amount = input("Enter Amount To Transfer: ")
@@ -65,7 +64,6 @@ def onets():
                     number2 = input("Confirm Number To Transfer Money: ")
                     while number1 != number2:
                         print("Number does not match. Please try again!")
-                        number1 = input("Enter Number To Transfer Money: ")
                         number2 = input("Confirm Number To Transfer Money: ")
                     else:
                         amount = input("Enter Amount To Transfer: ")
@@ -88,7 +86,6 @@ def onets():
                     number2 = input("Confirm Number To Transfer Money: ")
                     while number1 != number2:
                         print("Number does not match. Please try again!")
-                        number1 = input("Enter Number To Transfer Money: ")
                         number2 = input("Confirm Number To Transfer Money: ")
                     else:
                         amount = input("Enter Amount To Transfer: ")
@@ -111,7 +108,6 @@ def onets():
                     number2 = input("Confirm Number To Transfer Money: ")
                     while number1 != number2:
                         print("Number does not match. Please try again!")
-                        number1 = input("Enter Number To Transfer Money: ")
                         number2 = input("Confirm Number To Transfer Money: ")
                     else:
                         amount = input("Enter Amount To Transfer: ")
@@ -203,7 +199,6 @@ def momopay():
             number2 = input("Confirm Merchant ID/Payment Reference: ")
             while number1 != number2:
                 print("ID does not match. Please try again!")
-                number1 = input("Enter Merchant ID/Payment Reference: ")
                 number2 = input("Confirm Merchant ID/Payment Reference: ")
             else:
                 amount = input("Enter Amount To Transfer: ")
@@ -271,7 +266,6 @@ def airtime():
                             number2 = input("Recepient Number: ")
                             while number1 != number2:
                                 print("Number does not match. Please try again!")
-                                number1 = input("Enter Recepient Number: ")
                                 number2 = input("Confirm Recepient Number: ")
                             else:
                                 amount = input("Enter Amount To Purchase: ")
@@ -301,7 +295,6 @@ def airtime():
                                     number2 = input("Confirm Number To Buy Airtime: ")
                                     while number1 != number2:
                                         print("Number does not match. Please try again!")
-                                        number1 = input("Enter Number To Buy Airtime: ")
                                         number2 = input("Confirm Number To Buy Airtime: ")
                                     else:
                                         amount = input("Enter Amount To Purchase: ")
@@ -323,7 +316,6 @@ def airtime():
                                     number2 = input("Confirm Number To Buy Airtime: ")
                                     while number1 != number2:
                                         print("Number does not match. Please try again!")
-                                        number1 = input("Enter Number To Buy Airtime: ")
                                         number2 = input("Confirm Number To Buy Airtime: ")
                                     else:
                                         amount = input("Enter Amount To Purchase: ")
@@ -343,7 +335,6 @@ def airtime():
                                     number2 = input("Confirm Number To Buy Airtime: ")
                                     while number1 != number2:
                                         print("Number does not match. Please try again!")
-                                        number1 = input("Enter Number To Buy Airtime: ")
                                         number2 = input("Confirm Number To Buy Airtime: ")
                                     else:
                                         amount = input("Enter Amount To Purchase: ")
